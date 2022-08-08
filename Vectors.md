@@ -1,2 +1,2 @@
 # Linear Combinations
-The heart of linear algebra is in two operations-both with vectors. We add vectors to get _**v**_ + **_w_**. We multiply them by numbers c and d to get c _**v**_ and d **_w_**. Combining those two operations (adding c**_v_** to d**_w_**) gives the linear combination c _**v**_ + d _**w**_. 
+The heart of linear algebra is in two operations-both with vectors. We add vectors to get _**v**_ + **_w_**. We multiply them by numbers c and d to get c _**v**_ and d **_w_**. Combining those two operations (adding c **_v_** to d **_w_**) gives the linear combination c _**v**_ + d _**w**_. 

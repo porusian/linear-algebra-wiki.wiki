@@ -17,3 +17,7 @@ Each component is added to the corresponding component as a vector is a **column
 
 ## Scalar Multiplication
 A scalar is a number. A scaler is multiplied by each component or component in a matrix.
+
+
+# Image Projection
+A real-world image point coordinates are first converted to camera coordinates using an extrinsic calibration matrix and then to image coordinates using the intrinsic calibration matrix. Both of these matrices are transformation matrices.

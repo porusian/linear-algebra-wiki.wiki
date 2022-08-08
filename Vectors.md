@@ -1,5 +1,5 @@
 # Notations
-Vectors are written in boldface italic.
+* Vectors are written in boldface italic.
 
 # 
 # Linear Combinations

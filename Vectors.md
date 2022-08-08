@@ -20,4 +20,4 @@ A scalar is a number. A scaler is multiplied by each component or component in a
 
 
 # Image Projection
-A real-world image point coordinates are first converted to camera coordinates using an extrinsic calibration matrix and then to image coordinates using the intrinsic calibration matrix. Both of these matrices are transformation matrices.
+A real-world image point coordinates are first converted to camera coordinates using an extrinsic calibration matrix and then to image coordinates using the intrinsic calibration matrix. Both of these matrices are transformation matrices. More details [here](https://www.cs.toronto.edu/~jepson/csc420/notes/imageProjection.pdf).

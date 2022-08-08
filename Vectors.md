@@ -5,6 +5,8 @@
 # Linear Combinations
 The heart of linear algebra is in two operations-both with vectors. We add vectors to get _**v**_ + **_w_**. We multiply them by numbers c and d to get c _**v**_ and d **_w_**. Combining those two operations (adding c **_v_** to d **_w_**) gives the linear combination c _**v**_ + d _**w**_. 
 
+Take all linear combinations of u, or u and v, or u, v, w. In three dimensions, those combinations typically fill a line, then a plane, and the whole space R3. 
+
 ## Components of a Vector
 The value of a vector along each axis is also called a component.
 

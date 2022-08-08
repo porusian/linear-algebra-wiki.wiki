@@ -5,7 +5,13 @@
 # Linear Combinations
 The heart of linear algebra is in two operations-both with vectors. We add vectors to get _**v**_ + **_w_**. We multiply them by numbers c and d to get c _**v**_ and d **_w_**. Combining those two operations (adding c **_v_** to d **_w_**) gives the linear combination c _**v**_ + d _**w**_. 
 
-# Vector Addition
+## Components of a Vector
+The value of a vector along each axis is also called a component.
+
+## Vector Addition
 _**v**_ + _**w**_ 
 
 Each component is added to the corresponding component as a vector is a **column matrix**.
+
+## Scalar Multiplication
+A scalar is a number. A scaler is multiplied by each component or component in a matrix.

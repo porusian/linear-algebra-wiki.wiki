@@ -1,0 +1,2 @@
+# Linear Combinations
+The heart of linear algebra is in two operations-both with vectors. We add vectors to get v + w. We multiply them by numbers c and d to get cv and d w. Combining those two operations (adding cv to d w) gives the linear combination cv + d w. 

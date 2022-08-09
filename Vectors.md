@@ -35,3 +35,6 @@ The main point: To compute **_v.w_**, multiply each vi times wi. Then add all vi
 ## Length
 The length of a vector is the length of its arrow (the line and hat at the top, the usual representation of a vector on a graph). It is represented as 
 > ||_**v**_|| = sqrt(**_v_**.**_v_**)
+
+## Unit Vector
+A unit vector **_u_** has length 1. Then **_u_**.**_u_** = 1

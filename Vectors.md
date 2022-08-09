@@ -1,5 +1,4 @@
-# Notations
-* Vectors are written in boldface italic.
+
 
 # 
 # Linear Combinations
@@ -44,4 +43,9 @@ A unit vector **_u_** has length 1. Then
 * For a unit vector, divide any nonzero **_v_** by its length ||**_v_**||.
 * The unit vector u at angle 45° (left) divides _**v**_ = (1, 1) by its length ||**_v_**|| = sqrt(2). The unit vector _**u**_ = (cos theta, sin theta) is at angle theta. That is why we studied in school that,
 > cos(45deg) =  1/sqrt(2), sin(45deg) = 1/sqrt(2)
+
+
+# Notes
+* Vectors are written in boldface italic.
+* [https://www.quora.com/What-is-a-two-dimensional-plane](2D planes)
 

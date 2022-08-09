@@ -20,4 +20,9 @@ A scalar is a number. A scaler is multiplied by each component or component in a
 
 
 # Image Projection
+## Extrinsic calibration and Intrinsic calibration matrices
 A real-world image point coordinates are first converted to camera coordinates using an extrinsic calibration matrix and then to image coordinates using the intrinsic calibration matrix. Both of these matrices are transformation matrices. More details [here](https://www.cs.toronto.edu/~jepson/csc420/notes/imageProjection.pdf).
+
+# Lengths and Dot Products
+## Dot product
+This multiplication involves the separate products v1w1 and v2w2, but it doesn't stop there. Those two numbers are added to produce the single number v.w. This is the geometry section (lengths and angles). 

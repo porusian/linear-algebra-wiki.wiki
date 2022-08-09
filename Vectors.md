@@ -43,5 +43,5 @@ A unit vector **_u_** has length 1. Then
 * The standard unit vectors along the x and y axes are written _**i**_ and **_j_** . In the xy plane, the unit vector that makes an angle "theta" with the x axis is (cos theta, sin theta).
 * For a unit vector, divide any nonzero **_v_** by its length ||**_v_**||.
 * The unit vector u at angle 45° (left) divides _**v**_ = (1, 1) by its length ||**_v_**|| = sqrt(2). The unit vector _**u**_ = (cos theta, sin theta) is at angle theta. That is why we studied in school that 
-> `cos(45deg) and sin(45deg) = 1/sqrt(2)`
+> cos(45deg) and sin(45deg) = 1/sqrt(2)
 

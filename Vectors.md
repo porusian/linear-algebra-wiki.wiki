@@ -26,3 +26,7 @@ A real-world image point coordinates are first converted to camera coordinates u
 # Lengths and Dot Products
 ## Dot product
 This multiplication involves the separate products v1w1 and v2w2, but it doesn't stop there. Those two numbers are added to produce the single number **_v.w_**. This is the geometry section (lengths and angles). 
+
+**The dot product _w . v_ equals _v . w_. The order of v and w makes no difference. **
+
+## 

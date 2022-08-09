@@ -41,5 +41,5 @@ A unit vector **_u_** has length 1. Then
 > **_u_**.**_u_** = 1
 
 * The standard unit vectors along the x and y axes are written _**i**_ and **_j_** . In the xy plane, the unit vector that makes an angle "theta" with the x axis is (cos theta, sin theta).
-* For a unit vector, divide any nonzero v by its length II v II.
+* For a unit vector, divide any nonzero **_v_** by its length ||**_v_**||.
 

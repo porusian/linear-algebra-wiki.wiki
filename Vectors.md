@@ -52,7 +52,7 @@ A unit vector **_u_** has length 1. Then
 # Notes
 * Vectors are written in boldface italic.
 * [2-D plane](https://www.quora.com/What-is-a-two-dimensional-plane)
-* The geometric mean is defined as the [nth root](https://en.wikipedia.org/wiki/Nth_root) of the [product](https://en.wikipedia.org/wiki/Product_(mathematics)) of n numbers, i.e., for a set of numbers x1, x2, ..., xn, the geometric mean is defined as
+* The geometric mean is defined as the [nth root](https://en.wikipedia.org/wiki/Nth_root) of the [product](https://en.wikipedia.org/wiki/Product_(mathematics)) of n numbers, i.e., for a set of numbers x1, x2, ..., xn, the geometric mean is defined as.
 
-{\displaystyle \left(\prod _{i=1}^{n}x_{i}\right)^{\frac {1}{n}}={\sqrt[{n}]{x_{1}x_{2}\cdots x_{n}}}}{\displaystyle \left(\prod _{i=1}^{n}x_{i}\right)^{\frac {1}{n}}={\sqrt[{n}]{x_{1}x_{2}\cdots x_{n}}}}
+Geometric Mean  = nth-root(x1 . x2 . x3 . ... . xn)
 

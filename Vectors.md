@@ -30,4 +30,4 @@ This multiplication involves the separate products v1w1 and v2w2, but it doesn't
 * **The dot product _w.v_ equals _v.w_. The order of v and w makes no difference.**
 * **In mathematics, zero is always a special number. For dot products, it means that these two vectors are perpendicular.**
 
-## 
+The main point: To compute **_v.w_**, multiply each vi times wi. Then add all viwi. 

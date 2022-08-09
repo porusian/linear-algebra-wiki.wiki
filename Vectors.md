@@ -45,8 +45,8 @@ A unit vector **_u_** has length 1. Then
 # Angle between vectors
 * The dot product is zero when the angle is 90°.
 * Now suppose _**v**_ . _**w**_ is not zero. It may be positive, it may be negative. 
->  The angle is less than 90°when **_v_** . **_w_** is positive. 
->  The angle is above 90° when _**v**_ . _**w**_ is negative. 
+>  * The angle is less than 90°when **_v_** . **_w_** is positive. 
+>  * The angle is above 90° when _**v**_ . _**w**_ is negative. 
 
 # Notes
 * Vectors are written in boldface italic.

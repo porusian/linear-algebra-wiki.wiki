@@ -47,5 +47,5 @@ A unit vector **_u_** has length 1. Then
 
 # Notes
 * Vectors are written in boldface italic.
-* [https://www.quora.com/What-is-a-two-dimensional-plane](2D planes)
+* [2-D plane](https://www.quora.com/What-is-a-two-dimensional-plane)
 

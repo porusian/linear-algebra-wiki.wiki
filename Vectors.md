@@ -54,5 +54,5 @@ A unit vector **_u_** has length 1. Then
 * [2-D plane](https://www.quora.com/What-is-a-two-dimensional-plane)
 * The geometric mean is defined as the [nth root](https://en.wikipedia.org/wiki/Nth_root) of the [product](https://en.wikipedia.org/wiki/Product_(mathematics)) of n numbers, i.e., for a set of numbers x1, x2, ..., xn, the geometric mean is defined as.
 
-Geometric Mean  = nth-root(x1 . x2 . x3 . ... . xn)
+> Geometric Mean  = nth-root(x1 . x2 . x3 . ... . xn)
 

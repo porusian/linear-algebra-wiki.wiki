@@ -47,6 +47,7 @@ A unit vector **_u_** has length 1. Then
 * Now suppose _**v**_ . _**w**_ is not zero. It may be positive, it may be negative. 
 >  * The angle is less than 90°when **_v_** . **_w_** is positive. 
 >  * The angle is above 90° when _**v**_ . _**w**_ is negative. 
+* Unit vectors at angle theta have _**u**_ . **_U_** = cos theta. 
 
 # Notes
 * Vectors are written in boldface italic.

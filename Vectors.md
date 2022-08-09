@@ -39,3 +39,6 @@ The length of a vector is the length of its arrow (the line and hat at the top, 
 ## Unit Vector
 A unit vector **_u_** has length 1. Then 
 > **_u_**.**_u_** = 1
+
+The standard unit vectors along the x and y axes are written _**i**_ and **_j_** . In the xy plane, the unit vector that makes an angle "theta" with the x axis is (cos theta, sin theta).
+

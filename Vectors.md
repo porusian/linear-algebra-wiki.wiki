@@ -42,6 +42,12 @@ A unit vector **_u_** has length 1. Then
 > cos(45deg) =  1/sqrt(2), sin(45deg) = 1/sqrt(2)
 
 
+# Angle between vectors
+* The dot product is zero when the angle is 90°.
+* Now suppose _**v**_ . _**w**_ is not zero. It may be positive, it may be negative. 
+>  The angle is less than 90°when **_v_** . **_w_** is positive. 
+>  The angle is above 90° when _**v**_ . _**w**_ is negative. 
+
 # Notes
 * Vectors are written in boldface italic.
 * [2-D plane](https://www.quora.com/What-is-a-two-dimensional-plane)

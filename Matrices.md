@@ -33,8 +33,8 @@ Cyclic difference matrix is of the following form
 ## Dependence and Independence
 The vectors go into the columns of an n by n matrix:
 
-> Independent columns: Ax = 0 has one solution. A is an invertible matrix.
-> Dependent columns: Ax = 0 has many solutions. A is a singular matrix. 
+> * Independent columns: Ax = 0 has one solution. A is an invertible matrix.
+> * Dependent columns: Ax = 0 has many solutions. A is a singular matrix. 
 
 * Each of the vectors has a different plane means there is just one way to get b = 0 (Ax = b), by using 0 as coefficients, i.e., x = (0, 0, 0). Vectors are independent.
 

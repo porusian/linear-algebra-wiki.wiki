@@ -41,10 +41,3 @@ More pointers:
 * Each of the vectors has a different plane means there is just one way to get b = 0 (Ax = b), by using 0 as coefficients, i.e., x = (0, 0, 0). Vectors are independent.
 
 * Vectors have shared planes means there are more ways to get b = 0 (Ax = b), then just using 0 as coefficients, i.e. x = (0, 0, 0). Vectors are dependent.
- 
-
-# Row picture
-Each equation in Ax = b gives a line (n = 2) or a plane (n = 3) or a "hyperplane" (n > 3). They intersect at the solution or solutions if any. 
-
-# Column Picture
-Ax = b asks for a combination of columns to produce b

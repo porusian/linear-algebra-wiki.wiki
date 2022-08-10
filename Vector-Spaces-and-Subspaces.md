@@ -11,3 +11,7 @@ The nullspace of A consists of all solutions to Ax = O.
 
 # Rank of a Matrix
 Rank of a matrix is the number of pivot columns in it. A pivot column is that it not a combination of previous columns is **independent**.
+
+# Independence, Basis and Dimension 
+
+Independent vectors or basis vectors are the vectors that are not combinations

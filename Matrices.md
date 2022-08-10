@@ -36,7 +36,7 @@ The vectors go into the columns of an n by n matrix:
 > * Independent columns: Ax = 0 has one solution. A is an invertible matrix.
 > * Dependent columns: Ax = 0 has many solutions. A is a singular matrix. 
 
-More pointers
+More pointers:
 
 * Each of the vectors has a different plane means there is just one way to get b = 0 (Ax = b), by using 0 as coefficients, i.e., x = (0, 0, 0). Vectors are independent.
 

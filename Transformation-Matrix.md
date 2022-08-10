@@ -7,4 +7,4 @@ This [video](https://www.youtube.com/watch?v=NrQbaHCKElk) explains the rotation 
 See [here](https://en.wikipedia.org/wiki/Transformation_matrix).
 
 ## Graphics and computational geometry on compare screens
-* See (WebGL)[https://www.khronos.org/webgl/wiki/Getting_Started].
+* See [WebGL](https://www.khronos.org/webgl/wiki/Getting_Started).

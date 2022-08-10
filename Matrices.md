@@ -18,4 +18,4 @@ If the differences of the x's are the b's, the sums of the b's are the x's. That
 `Ax = b and x = Sb`
 
 ### Note on calculus
-Let me connect these special matrices A and S to calculus. The vector x changes to a function x(t). The differences Ax become the derivative dx/dt = b(t). In the inverse direction, the sum Sb becomes the integral of b(t). **The Fundamental Theorem of Calculus says that integration S is the inverse of differentiation A. **
+Let me connect these special matrices A and S to calculus. The vector x changes to a function x(t). The differences Ax become the derivative dx/dt = b(t). In the inverse direction, the sum Sb becomes the integral of b(t). **The Fundamental Theorem of Calculus says that integration S is the inverse of differentiation A.**

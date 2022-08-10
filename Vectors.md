@@ -58,3 +58,5 @@ A unit vector **_u_** has length 1. Then
 
 > Geometric Mean  = nth-root(x1 . x2 . x3 . ... . xn)
 
+* Plotting a 3d vector, see [this](https://youtu.be/r-eJMJzJr_o) video
+

@@ -1,4 +1,7 @@
 # Vector Spaces and Subspaces
+# Vector space
+A vector space is a collection of mathematical objects called vectors, along with some operations you can do on them. Two operations are defined in a vector space: addition of two vectors and multiplication of a vector with a scalar. These operations can change the size of a vector and the direction it points to.
+
 1. Rn contains all column vectors with n real components.
 2. M (2 by 2 matrices) and F (functions) and Z (zero vector alone) are vector spaces.
 3. A subspace containing v and w must contain all their combinations cv + d w.

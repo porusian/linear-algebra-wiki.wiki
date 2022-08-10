@@ -1,5 +1,7 @@
 # Solution
-For solving any system of the linear equations the simple technique is substitution, where were substitute x with coefficients that generate b (Remember `Ax = b`)
+For solving any system of the linear equations the simple technique is substitution, where were substitute x with coefficients that generate b (Remember `Ax = b`).
+
+We can use multiplication by rows (Ax) or columns (x _**u**_ + y **_w_**  + z **_w_**) in this method. 
 # Row picture
 Each equation in Ax = b gives a line (n = 2) or a plane (n = 3) or a "hyperplane" (n > 3). They intersect at the solution or solutions if any. 
 

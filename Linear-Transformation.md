@@ -3,3 +3,5 @@ When a matrix A multiplies a vector **_v_**, it "transforms" v into another vect
 A transformation is linear if it meets these requirements for all _**v**_ and **_w_**
 * a) T( **v** + _**w**_ ) = T( **v** ) + T( **_w_** )
 * b) T(c _**v**_ ) = cT( _**v**_ ) for all c. 
+
+Linear transformation can be to same space or to another.

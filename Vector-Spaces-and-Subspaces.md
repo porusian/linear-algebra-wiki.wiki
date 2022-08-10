@@ -15,3 +15,4 @@ Rank of a matrix is the number of pivot columns in it. A pivot column is that it
 # Independence, Basis and Dimension 
 
 **Independent vectors** or **basis vectors** are the vectors that are not combinations and can be independently defined.
+

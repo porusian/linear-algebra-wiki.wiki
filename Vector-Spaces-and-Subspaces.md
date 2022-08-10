@@ -19,3 +19,6 @@ Rank of a matrix is the number of pivot columns in it. A pivot column is that it
 * **Basis for space** basis vectors in place.
 * **Dimension of a space** number of vectors in a basis.
 
+
+# Row and column spaces
+The column space (also called the range or image) of a matrix A is the span (set of all possible linear combinations) of its column vectors. 

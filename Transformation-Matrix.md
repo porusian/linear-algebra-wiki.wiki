@@ -6,5 +6,6 @@ This [video](https://www.youtube.com/watch?v=NrQbaHCKElk) explains the rotation 
 ## Different Type transformation matrix
 See [here](https://en.wikipedia.org/wiki/Transformation_matrix).
 
-## Graphics and computational geometry on compare screens
-* See [WebGL](https://www.khronos.org/webgl/wiki/Getting_Started).
+## Graphics and computational geometry on computer screens
+* See [WebGL](https://www.khronos.org/webgl/wiki/Getting_Started), mainly for 3D graphics.
+* See CSS [transform](https://developer.mozilla.org/en-US/docs/Web/CSS/transform)

@@ -1,0 +1,6 @@
+1. Rn contains all column vectors with n real components.
+2. M (2 by 2 matrices) and F (functions) and Z (zero vector alone) are vector spaces.
+3. A subspace containing v and w must contain all their combinations cv + d w.
+4. The combinations of the columns of A form the column space C (A). Then the
+column space is "spanned" by the columns.
+5. Ax = b has a solution exactly when b is in the column space of A.

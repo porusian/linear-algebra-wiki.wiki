@@ -7,3 +7,12 @@ contains differences of the input vector x.
 An Invertible Matrix is a square matrix defined as invertible if the product of the matrix and its inverse is the identity matrix.
 
 ![](https://images.deepai.org/django-summernote/2019-05-24/878fd0e3-832f-499c-bc5e-1477d1699ac2.png)
+
+## Inverse of a Matrix
+Inverse of a matrix is a matrix that when multiple by a matrix gives an identity matrix.
+
+
+## Differences and Sums in Ax = b
+If the differences of the x's are the b's, the sums of the b's are the x's. That was true for the odd numbers b = (1,3,5) and the squares x = (1,4,9). It is true for all vectors. The sum matrix S is the inverse of the difference matrix A. 
+
+`Ax = b and x = Sb`

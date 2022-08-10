@@ -21,4 +21,4 @@ Rank of a matrix is the number of pivot columns in it. A pivot column is that it
 
 
 # Row and column spaces
-The column space (also called the range or image) of a matrix A is the span (set of all possible linear combinations) of its column vectors. 
+The column space (also called the range or image) of a matrix A is the span (set of all possible linear combinations) of its column vectors. Based on the same analogy we define the row spaces.

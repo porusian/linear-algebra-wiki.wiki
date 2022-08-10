@@ -22,4 +22,4 @@ Let me connect these special matrices A and S to calculus. The vector x changes 
 
 ## Cyclic Difference Matrix
 Cyclic difference matrix is of the following form
-[form](https://wikimedia.org/api/rest_v1/media/math/render/svg/4f93b3b2bc42921bfa0444d4acff88a6414bf251)
+(![](https://wikimedia.org/api/rest_v1/media/math/render/svg/4f93b3b2bc42921bfa0444d4acff88a6414bf251))

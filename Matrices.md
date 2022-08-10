@@ -19,3 +19,7 @@ If the differences of the x's are the b's, the sums of the b's are the x's. That
 
 ### Note on calculus
 Let me connect these special matrices A and S to calculus. The vector x changes to a function x(t). The differences Ax become the derivative dx/dt = b(t). In the inverse direction, the sum Sb becomes the integral of b(t). **The Fundamental Theorem of Calculus says that integration S is the inverse of differentiation A.**
+
+## Cyclic Difference Matrix
+Cyclic difference matrix is of the following form
+[form](https://wikimedia.org/api/rest_v1/media/math/render/svg/4f93b3b2bc42921bfa0444d4acff88a6414bf251)

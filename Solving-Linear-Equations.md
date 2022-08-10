@@ -1,3 +1,5 @@
+# Solution
+For solving any system of the linear equations the simple technique is substitution, where were substitute x with coefficients that generate b (Remember `Ax = b`)
 # Row picture
 Each equation in Ax = b gives a line (n = 2) or a plane (n = 3) or a "hyperplane" (n > 3). They intersect at the solution or solutions if any. 
 

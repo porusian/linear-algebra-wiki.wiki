@@ -1,4 +1,4 @@
-# Matrix
+# Difference Matrix
 A combination can ne written as matrix of form Ax = b. It implies that the matrix A acts on the vector x. The result Ax is a
 combination b of the columns of A. The input is x and the output is b = Ax. This A is a "difference matrix" because b
 contains differences of the input vector x.
@@ -20,7 +20,11 @@ If the differences of the x's are the b's, the sums of the b's are the x's. That
 ### Note on calculus
 Let me connect these special matrices A and S to calculus. The vector x changes to a function x(t). The differences Ax become the derivative dx/dt = b(t). In the inverse direction, the sum Sb becomes the integral of b(t). **The Fundamental Theorem of Calculus says that integration S is the inverse of differentiation A.**
 
-## Cyclic Difference Matrix
+## Cyclic Difference
+### Cyclic Difference Matrix
 Cyclic difference matrix is of the following form
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/4f93b3b2bc42921bfa0444d4acff88a6414bf251)
+
+
+**It is impossible to find the solution to Cx = b, because the three equations either have infinitely many solutions or else no solution. Where C is the cyclic matrix.**

@@ -3,6 +3,9 @@ The heart of linear algebra is in two operations-both with vectors. We add vecto
 
 Take all linear combinations of u, or u and v, or u, v, w. In three dimensions, those combinations typically fill a line, then a plane, and the whole space R3. 
 
+## Column vector and row vectors
+Column vectors has component defined for n dimensions as a column. Row vectors have the components defined for the same dimension.
+
 ## Components of a Vector
 The value of a vector along each axis is also called a component.
 

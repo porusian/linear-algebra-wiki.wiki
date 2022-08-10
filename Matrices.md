@@ -28,3 +28,15 @@ Cyclic difference matrix is of the following form
 
 
 **It is impossible to find the solution to Cx = b, because the three equations either have infinitely many solutions or else no solution. Where C is the cyclic matrix.**
+
+
+## Dependence and Independence
+The vectors go into the columns of an n by n matrix:
+
+Independent columns: Ax = 0 has one solution. A is an invertible matrix.
+Dependent columns: Ax = 0 has many solutions. A is a singular matrix. 
+
+* Each of the vectors has a different plane means there is just one way to get b = 0 (Ax = b), by using 0 as coefficients, i.e., x = (0, 0, 0). Vectors are independent.
+
+* Vectors have shared planes means there are more ways to get b = 0 (Ax = b), then just using 0 as coefficients, i.e. x = (0, 0, 0). Vectors are dependent.
+ 

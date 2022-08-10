@@ -5,3 +5,6 @@
 4. The combinations of the columns of A form the column space C (A). Then the
 column space is "spanned" by the columns.
 5. Ax = b has a solution exactly when b is in the column space of A.
+
+## Nullspace of A: Solving Ax = 0
+The nullspace of A consists of all solutions to Ax = O.

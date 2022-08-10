@@ -41,3 +41,18 @@ More pointers:
 * Each of the vectors has a different plane means there is just one way to get b = 0 (Ax = b), by using 0 as coefficients, i.e., x = (0, 0, 0). Vectors are independent.
 
 * Vectors have shared planes means there are more ways to get b = 0 (Ax = b), then just using 0 as coefficients, i.e. x = (0, 0, 0). Vectors are dependent.
+
+
+
+# Inverse of a matrix
+(See more details here)[https://www.mathsisfun.com/algebra/matrix-inverse.html]
+
+
+# Transpose Matrix
+Replacing rows with columns.
+
+# Permutation Matrix
+A permutation matrix P has the rows of the identity matrix in any order. It is used to permute another matrix.
+
+# Determinant 
+Details [here](https://www.mathsisfun.com/algebra/matrix-determinant.html)

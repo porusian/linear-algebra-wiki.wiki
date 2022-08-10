@@ -9,7 +9,7 @@ The value of a vector along each axis is also called a component.
 ## Vector Addition
 _**v**_ + _**w**_ 
 
-Each component is added to the corresponding component as a vector is a **column matrix**.
+Each component is added to the corresponding component to generate a new matrix component, as a vector is a **column matrix**.
 
 ## Scalar Multiplication
 A scalar is a number. A scaler is multiplied by each component or component in a matrix.

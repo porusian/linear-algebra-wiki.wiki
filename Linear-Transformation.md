@@ -4,4 +4,4 @@ A transformation is linear if it meets these requirements for all _**v**_ and **
 * a) T( **v** + _**w**_ ) = T( **v** ) + T( **_w_** )
 * b) T(c _**v**_ ) = cT( _**v**_ ) for all c. 
 
-Linear transformation can be to same space or to another.
+**Linear transformation can be to same space or to another.**

@@ -1,5 +1,5 @@
-# Solution
-For solving any system of the linear equations the simple technique is substitution, where were substitute x with coefficients that generate b (Remember `Ax = b`).
+# Solution by substitution
+For solving any system of linear equations, the simple technique is a substitution, where were substitute x with coefficients that generate b (Remember `Ax = b`).
 
 We can use multiplication by rows (Ax) or columns (x _**u**_ + y **_w_**  + z **_w_**) in this method. 
 # Row picture
